@@ -45,6 +45,8 @@ I'm not an experienced developer. I am a curious builder who learns by making th
 ##
 Thanks for visiting.
 
+<img src="https://raw.githubusercontent.com/Iam-Phasma/Iam-Phasma/output/snake.svg" alt="Snake animation eating my GitHub contributions" />
+
 
 
 
