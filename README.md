@@ -43,13 +43,14 @@ I'm not an experienced developer. I am a curious builder who learns by making th
 </p>
 
 ##
-Thanks for visiting.
+<strong>💭 Visualization of my unimportant thoughts</strong>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Iam-Phasma/Iam-Phasma/refs/heads/output/snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Iam-Phasma/Iam-Phasma/refs/heads/output/snake-light.svg" />
   <img src="https://raw.githubusercontent.com/Iam-Phasma/Iam-Phasma/refs/heads/output/snake.svg" alt="Snake animation eating my GitHub contributions" />
 </picture>
+
 
 
 
