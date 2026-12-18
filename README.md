@@ -43,7 +43,7 @@ I'm not an experienced developer. I am a curious builder who learns by making th
 </p>
 
 ##
-<strong>💭 Visualization of my unimportant thoughts</strong>
+<strong>💭 Visualization of my not so important thoughts</strong>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Iam-Phasma/Iam-Phasma/refs/heads/output/snake.svg" />
